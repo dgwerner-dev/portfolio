@@ -97,7 +97,7 @@ export const projectsMeta = {
     tags: ["Unity", "C#", "2D", "Top-Down", "Game Design"],
   },
   biosthetics: {
-    github: "https://github.com/dgwerner-dev/v0-bioesthetics",
+    github: "",
     live: "https://bioesthetics.com.br/",
     cover: "biosthetics",
     tags: ["Next.js", "TypeScript", "Tailwind", "v0", "Vercel"],
@@ -105,7 +105,7 @@ export const projectsMeta = {
   dgwo: { github: "", live: "", tags: ["Microservices", "Messaging", "SaaS", "XML", "AI Agents"] },
   "fullstack-test-emsr": {
     github: "https://github.com/dgwerner-dev/fullstack-test-emsr",
-    live: "https://fullstack-test-emsr-frontend.vercel.app",
+    live: "",
     tags: ["Node.js", "TypeScript", "Express", "PostgreSQL", "Prisma", "Redis", "JWT", "Next.js", "Tailwind"],
   },
   "toystore-webapp": {

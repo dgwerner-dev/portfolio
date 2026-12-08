@@ -15,7 +15,7 @@ import { CONTACT_INFO } from "@/config/contact";
 import { useLang } from "@/i18n/LanguageContext";
 import { validateContactForm } from "@/utils/helpers";
 
-const FORMSPREE_ENDPOINT = `https://formspree.io/f/${import.meta.env.VITE_FORMSPREE_ID}`;
+const FORMSPREE_ID = (import.meta.env.VITE_FORMSPREE_ID || "").trim();
 
 const INITIAL_FORM = { name: "", email: "", subject: "", message: "" };
 
@@ -84,10 +84,17 @@ const Contact = () => {
       return;
     }
 
+    if (!FORMSPREE_ID) {
+      const body = `${formData.name}\n\n${formData.message}`;
+      window.location.href = `mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(body)}`;
+      setSubmitStatus("mailto");
+      return;
+    }
+
     setIsSubmitting(true);
 
     try {
-      const response = await fetch(FORMSPREE_ENDPOINT, {
+      const response = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formData),
@@ -341,6 +348,16 @@ const Contact = () => {
                   className="text-green-400 text-center text-sm sm:text-base"
                 >
                   {t.contact.success}
+                </motion.p>
+              )}
+
+              {submitStatus === "mailto" && (
+                <motion.p
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  className="text-gray-200 text-center text-sm sm:text-base"
+                >
+                  {t.contact.mailto}
                 </motion.p>
               )}
 

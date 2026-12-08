@@ -94,7 +94,19 @@ const ZombieRuralPreview = ({ hint, badge }) => {
       });
     };
 
+    const typingTarget = (target) => {
+      if (!(target instanceof HTMLElement)) return false;
+      const tag = target.tagName;
+      return tag === "INPUT" || tag === "TEXTAREA" || target.isContentEditable;
+    };
+    const controlsGame = (event) => {
+      if (document.querySelector("[data-search-dialog]")) return false;
+      if (typingTarget(event.target) || typingTarget(document.activeElement)) return false;
+      const active = document.activeElement;
+      return active === canvas || wrap.contains(active);
+    };
     const onKeyDown = (e) => {
+      if (!controlsGame(e)) return;
       const k = e.key.toLowerCase();
       if (["arrowup", "arrowdown", "arrowleft", "arrowright", " ", "w", "a", "s", "d"].includes(k) || e.code === "Space") {
         e.preventDefault();
@@ -103,6 +115,7 @@ const ZombieRuralPreview = ({ hint, badge }) => {
       if (k === " " || e.code === "Space") shoot();
     };
     const onKeyUp = (e) => keys.delete(e.key.toLowerCase());
+    const onBlur = () => keys.clear();
 
     const pointerPos = (e) => {
       const rect = canvas.getBoundingClientRect();
@@ -115,6 +128,7 @@ const ZombieRuralPreview = ({ hint, badge }) => {
     };
 
     const onPointerDown = (e) => {
+      canvas.focus({ preventScroll: true });
       e.preventDefault();
       pointer = { ...pointerPos(e), active: true };
       shoot();
@@ -319,6 +333,7 @@ const ZombieRuralPreview = ({ hint, badge }) => {
       window.addEventListener("resize", resize);
       window.addEventListener("keydown", onKeyDown);
       window.addEventListener("keyup", onKeyUp);
+      canvas.addEventListener("blur", onBlur);
       canvas.addEventListener("pointerdown", onPointerDown);
       canvas.addEventListener("pointermove", onPointerMove);
       window.addEventListener("pointerup", onPointerUp);
@@ -333,6 +348,7 @@ const ZombieRuralPreview = ({ hint, badge }) => {
         window.removeEventListener("resize", resize);
         window.removeEventListener("keydown", onKeyDown);
         window.removeEventListener("keyup", onKeyUp);
+        canvas.removeEventListener("blur", onBlur);
         canvas.removeEventListener("pointerdown", onPointerDown);
         canvas.removeEventListener("pointermove", onPointerMove);
         window.removeEventListener("pointerup", onPointerUp);
@@ -356,7 +372,8 @@ const ZombieRuralPreview = ({ hint, badge }) => {
     >
       <canvas
         ref={canvasRef}
-        className="absolute inset-0 h-full w-full touch-none cursor-crosshair"
+        className="absolute inset-0 h-full w-full touch-none cursor-crosshair focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-amber-200/80"
+        tabIndex={0}
         aria-label={hint}
       />
       <div className="pointer-events-none absolute top-3 right-3 rounded-full bg-black/55 px-3 py-1 text-[11px] font-medium tracking-wide text-amber-100/90 border border-white/10">

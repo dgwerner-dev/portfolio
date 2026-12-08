@@ -427,6 +427,7 @@ const en = {
     send: "Send Message",
     sending: "Sending...",
     success: "Message sent successfully! I'll get back to you soon.",
+    mailto: "Your message opens in your email app.",
     error: "Something went wrong. Please try again or email me directly.",
     errors: {
       name: "Name must be at least 2 characters",

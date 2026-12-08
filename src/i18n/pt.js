@@ -429,6 +429,7 @@ const pt = {
     send: "Enviar mensagem",
     sending: "Enviando...",
     success: "Mensagem enviada com sucesso! Responderei em breve.",
+    mailto: "A mensagem abre no seu e-mail.",
     error:
       "Algo deu errado. Tente novamente ou envie um e-mail diretamente.",
     errors: {
