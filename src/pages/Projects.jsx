@@ -1,3 +1,4 @@
+import coverBiosthetics from "@/assets/projects/biosthetics/cover.jpg";
 import coverZombie from "@/assets/projects/zombierural/cover.jpg";
 import { ScrollAnimation } from "@/components/ScrollAnimation";
 import ZombieRuralPreview from "@/components/ZombieRuralPreview";
@@ -12,6 +13,11 @@ const gradients = [
   "from-sky-500/30 to-blue-500/10",
   "from-rose-500/30 to-orange-500/10",
 ];
+
+const projectCovers = {
+  biosthetics: coverBiosthetics,
+  zombierural: coverZombie,
+};
 
 const ProjectLinks = ({ project, t }) => (
   <div className="flex flex-wrap gap-4">
@@ -146,35 +152,47 @@ const Projects = () => {
       </div>
 
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {rest.map((project) => (
-          <ScrollAnimation key={project.id}>
-            <div className="bg-gray-800/50 rounded-lg overflow-hidden backdrop-blur-sm h-full flex flex-col">
-              <div
-                className={`h-32 bg-gradient-to-br ${project.gradient} flex items-center justify-center`}
-                aria-hidden="true"
-              >
-                <FolderGit2 className="w-12 h-12 text-white/70" />
-              </div>
-              <div className="p-6 flex flex-col flex-grow">
-                <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
-                <p className="text-gray-400 mb-4 flex-grow">
-                  {project.description}
-                </p>
-                <div className="flex flex-wrap gap-2 mb-4">
-                  {project.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="px-2 py-1 text-sm bg-purple-500/20 rounded"
-                    >
-                      {tag}
-                    </span>
-                  ))}
+        {rest.map((project) => {
+          const cover = projectCovers[project.cover] || projectCovers[project.id];
+          return (
+            <ScrollAnimation key={project.id}>
+              <div className="bg-gray-800/50 rounded-lg overflow-hidden backdrop-blur-sm h-full flex flex-col">
+                {cover ? (
+                  <img
+                    src={cover}
+                    alt={project.title}
+                    loading="lazy"
+                    className="w-full h-32 object-cover bg-[#faf8f5]"
+                  />
+                ) : (
+                  <div
+                    className={`h-32 bg-gradient-to-br ${project.gradient} flex items-center justify-center`}
+                    aria-hidden="true"
+                  >
+                    <FolderGit2 className="w-12 h-12 text-white/70" />
+                  </div>
+                )}
+                <div className="p-6 flex flex-col flex-grow">
+                  <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
+                  <p className="text-gray-400 mb-4 flex-grow">
+                    {project.description}
+                  </p>
+                  <div className="flex flex-wrap gap-2 mb-4">
+                    {project.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="px-2 py-1 text-sm bg-purple-500/20 rounded"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                  <ProjectLinks project={project} t={t} />
                 </div>
-                <ProjectLinks project={project} t={t} />
               </div>
-            </div>
-          </ScrollAnimation>
-        ))}
+            </ScrollAnimation>
+          );
+        })}
       </div>
     </div>
   );

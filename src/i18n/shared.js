@@ -96,6 +96,12 @@ export const projectsMeta = {
     interactive: true,
     tags: ["Unity", "C#", "2D", "Top-Down", "Game Design"],
   },
+  biosthetics: {
+    github: "https://github.com/dgwerner-dev/v0-bioesthetics",
+    live: "https://bioesthetics.com.br/",
+    cover: "biosthetics",
+    tags: ["Next.js", "TypeScript", "Tailwind", "v0", "Vercel"],
+  },
   dgwo: { github: "", live: "", tags: ["Microservices", "Messaging", "SaaS", "XML", "AI Agents"] },
   "fullstack-test-emsr": {
     github: "https://github.com/dgwerner-dev/fullstack-test-emsr",

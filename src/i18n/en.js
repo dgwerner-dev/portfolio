@@ -74,7 +74,7 @@ const en = {
         title: "Projects",
         description: "View my projects and repositories",
         path: "/projects",
-        keywords: ["projects", "portfolio", "github", "code", "dgwo consult", "saas", "api", "zombie", "unity", "game", "chapada"],
+        keywords: ["projects", "portfolio", "github", "code", "dgwo consult", "saas", "api", "zombie", "unity", "game", "chapada", "biosthetics", "bioesthetics", "clinic"],
       },
       {
         title: "Certifications",
@@ -362,6 +362,11 @@ const en = {
         title: "Zombie Invasion in Chapada Diamantina",
         description:
           "2D top-down Unity game set in the rural Chapada Diamantina. Captain Silva fights zombie hordes, collects ammo and medkits, and must reach the mountain shelter. Below: a lightweight in-browser preview (not the full Unity build).",
+      },
+      biosthetics: {
+        title: "Biosthetics",
+        description:
+          "Institutional website for the Bioesthetics clinic in São Leopoldo (RS): aesthetic and restorative dentistry, professional and procedure pages, downloadable materials and WhatsApp integration. Live at bioesthetics.com.br.",
       },
       dgwo: {
         title: "DGWO Consult",

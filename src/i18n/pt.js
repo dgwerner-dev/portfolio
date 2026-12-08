@@ -75,7 +75,7 @@ const pt = {
         title: "Projetos",
         description: "Projetos e repositórios",
         path: "/projects",
-        keywords: ["projetos", "portfólio", "github", "código", "dgwo consult", "saas", "api", "zumbi", "zombie", "unity", "jogo", "chapada"],
+        keywords: ["projetos", "portfólio", "github", "código", "dgwo consult", "saas", "api", "zumbi", "zombie", "unity", "jogo", "chapada", "biosthetics", "bioesthetics", "clínica"],
       },
       {
         title: "Certificações",
@@ -364,6 +364,11 @@ const pt = {
         title: "Invasão Zumbi na Chapada Diamantina",
         description:
           "Jogo 2D top-down em Unity ambientado na zona rural da Chapada Diamantina. A Capitã Silva enfrenta hordas de zumbis, coleta munição e kits médicos e precisa alcançar o abrigo nas montanhas. Abaixo: preview leve no navegador (não é o build Unity completo).",
+      },
+      biosthetics: {
+        title: "Biosthetics",
+        description:
+          "Site institucional da clínica Bioesthetics em São Leopoldo (RS): odontologia estética e restauradora, páginas de profissionais e procedimentos, materiais para download e integração com WhatsApp. Publicado em bioesthetics.com.br.",
       },
       dgwo: {
         title: "DGWO Consult",
