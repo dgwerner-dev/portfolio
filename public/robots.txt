@@ -1,4 +1,4 @@
-# robots.txt for https://dgwerner.vercel.app/
+# robots.txt for https://portfolio.dgwoconsult.com/
 
 User-agent: *
 Allow: /
@@ -25,4 +25,4 @@ Allow: /manifest.json
 Allow: /og-image.png
 Allow: /favicon.ico
 
-Sitemap: https://dgwerner.vercel.app/sitemap.xml
+Sitemap: https://portfolio.dgwoconsult.com/sitemap.xml

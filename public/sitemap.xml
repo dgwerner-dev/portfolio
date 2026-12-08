@@ -7,7 +7,7 @@
 
   <!-- Home Page - Highest Priority -->
   <url>
-    <loc>https://dgwerner.vercel.app/</loc>
+    <loc>https://portfolio.dgwoconsult.com/</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -15,7 +15,7 @@
 
   <!-- About Page - High Priority -->
   <url>
-    <loc>https://dgwerner.vercel.app/about</loc>
+    <loc>https://portfolio.dgwoconsult.com/about</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -23,7 +23,7 @@
 
   <!-- Projects Page - Very High Priority (Portfolio) -->
   <url>
-    <loc>https://dgwerner.vercel.app/projects</loc>
+    <loc>https://portfolio.dgwoconsult.com/projects</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -31,7 +31,7 @@
 
   <!-- Skills Page - High Priority -->
   <url>
-    <loc>https://dgwerner.vercel.app/skills</loc>
+    <loc>https://portfolio.dgwoconsult.com/skills</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -39,7 +39,7 @@
 
   <!-- Experience Page - High Priority -->
   <url>
-    <loc>https://dgwerner.vercel.app/experience</loc>
+    <loc>https://portfolio.dgwoconsult.com/experience</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -47,7 +47,7 @@
 
   <!-- Education Page - Medium Priority -->
   <url>
-    <loc>https://dgwerner.vercel.app/education</loc>
+    <loc>https://portfolio.dgwoconsult.com/education</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
@@ -55,7 +55,7 @@
 
   <!-- Certificates Page - Medium Priority -->
   <url>
-    <loc>https://dgwerner.vercel.app/certificates</loc>
+    <loc>https://portfolio.dgwoconsult.com/certificates</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -63,7 +63,7 @@
 
   <!-- Contact Page - Medium Priority -->
   <url>
-    <loc>https://dgwerner.vercel.app/contact</loc>
+    <loc>https://portfolio.dgwoconsult.com/contact</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>

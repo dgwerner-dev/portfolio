@@ -1,5 +1,5 @@
 export const SITE_URL =
-  import.meta.env.VITE_SITE_URL || "https://dgwerner.vercel.app";
+  import.meta.env.VITE_SITE_URL || "https://portfolio.dgwoconsult.com";
 
 export const GITHUB_USERNAME =
   import.meta.env.VITE_GITHUB_USERNAME || "dgwerner-dev";

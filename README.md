@@ -30,7 +30,7 @@ npm run lint
 | --- | --- |
 | `VITE_FORMSPREE_ID` | ID do formulário no Formspree (necessário para o envio de mensagens na página de contato) |
 | `VITE_GITHUB_USERNAME` | Usuário do GitHub (padrão `dgwerner-dev`) |
-| `VITE_SITE_URL` | URL pública do site (padrão `https://dgwerner.vercel.app`) |
+| `VITE_SITE_URL` | URL pública do site (padrão `https://portfolio.dgwoconsult.com`) |
 
 > Ao publicar com outro domínio, atualize também a URL em `index.html`, `public/sitemap.xml` e `public/robots.txt`.
 
