@@ -88,6 +88,14 @@ export const experienceSkills = {
 };
 
 export const projectsMeta = {
+  zombierural: {
+    github: "https://github.com/dgwerner-dev/zombierural",
+    live: "",
+    gameplay: "",
+    featured: true,
+    interactive: true,
+    tags: ["Unity", "C#", "2D", "Top-Down", "Game Design"],
+  },
   dgwo: { github: "", live: "", tags: ["Microservices", "Messaging", "SaaS", "XML", "AI Agents"] },
   "fullstack-test-emsr": {
     github: "https://github.com/dgwerner-dev/fullstack-test-emsr",

@@ -74,7 +74,7 @@ const en = {
         title: "Projects",
         description: "View my projects and repositories",
         path: "/projects",
-        keywords: ["projects", "portfolio", "github", "code", "dgwo consult", "saas", "api"],
+        keywords: ["projects", "portfolio", "github", "code", "dgwo consult", "saas", "api", "zombie", "unity", "game", "chapada"],
       },
       {
         title: "Certifications",
@@ -353,7 +353,16 @@ const en = {
     code: "Code",
     live: "Live",
     private: "Private code",
+    gameplay: "Watch gameplay",
+    gameplaySoon: "Gameplay coming soon",
+    previewBadge: "Interactive preview",
+    previewHint: "WASD / arrows to move · Space or click to shoot · touch and drag on mobile",
     items: {
+      zombierural: {
+        title: "Zombie Invasion in Chapada Diamantina",
+        description:
+          "2D top-down Unity game set in the rural Chapada Diamantina. Captain Silva fights zombie hordes, collects ammo and medkits, and must reach the mountain shelter. Below: a lightweight in-browser preview (not the full Unity build).",
+      },
       dgwo: {
         title: "DGWO Consult",
         description:

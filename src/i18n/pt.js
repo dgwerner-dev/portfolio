@@ -75,7 +75,7 @@ const pt = {
         title: "Projetos",
         description: "Projetos e repositórios",
         path: "/projects",
-        keywords: ["projetos", "portfólio", "github", "código", "dgwo consult", "saas", "api"],
+        keywords: ["projetos", "portfólio", "github", "código", "dgwo consult", "saas", "api", "zumbi", "zombie", "unity", "jogo", "chapada"],
       },
       {
         title: "Certificações",
@@ -355,7 +355,16 @@ const pt = {
     code: "Código",
     live: "Demo",
     private: "Código privado",
+    gameplay: "Ver gameplay",
+    gameplaySoon: "Gameplay em breve",
+    previewBadge: "Preview interativo",
+    previewHint: "WASD / setas para mover · Espaço ou clique para atirar · toque e arraste no celular",
     items: {
+      zombierural: {
+        title: "Invasão Zumbi na Chapada Diamantina",
+        description:
+          "Jogo 2D top-down em Unity ambientado na zona rural da Chapada Diamantina. A Capitã Silva enfrenta hordas de zumbis, coleta munição e kits médicos e precisa alcançar o abrigo nas montanhas. Abaixo: preview leve no navegador (não é o build Unity completo).",
+      },
       dgwo: {
         title: "DGWO Consult",
         description:

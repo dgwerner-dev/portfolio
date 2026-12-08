@@ -5,4 +5,5 @@ export { default as Loading } from "./Loading";
 export { default as Navbar } from "./Navbar";
 export { ScrollAnimation } from "./ScrollAnimation";
 export { default as SearchDialog } from "./SearchDialog";
+export { default as ZombieRuralPreview } from "./ZombieRuralPreview";
 export * from "./TechLogos";
