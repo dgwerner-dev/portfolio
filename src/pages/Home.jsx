@@ -1,4 +1,5 @@
-import cvPdf from "@/assets/files/cv_pdf/Daniel_Werner_CV.pdf";
+import cvPdfEn from "@/assets/files/cv_pdf/Daniel_Werner_En.pdf";
+import cvPdfPt from "@/assets/files/cv_pdf/Daniel_Werner_Pt.pdf";
 import { VercelLogo } from "@/components/TechLogos";
 import { CONTACT_INFO, GITHUB_USERNAME } from "@/config/contact";
 import { useLang } from "@/i18n/LanguageContext";
@@ -20,7 +21,8 @@ import useSWR from "swr";
 const GITHUB_API = `https://api.github.com/users/${GITHUB_USERNAME}`;
 
 const Home = () => {
-  const { t } = useLang();
+  const { lang, t } = useLang();
+  const cvPdf = lang === "en" ? cvPdfEn : cvPdfPt;
   const [copied, setCopied] = useState(false);
 
   const { data: githubData } = useSWR(GITHUB_API, fetcher, {

@@ -1,4 +1,5 @@
-import cvPdf from "@/assets/files/cv_pdf/Daniel_Werner_CV.pdf";
+import cvPdfEn from "@/assets/files/cv_pdf/Daniel_Werner_En.pdf";
+import cvPdfPt from "@/assets/files/cv_pdf/Daniel_Werner_Pt.pdf";
 import profileImg from "@/assets/profile/profile.png";
 import { ScrollAnimation } from "@/components/ScrollAnimation";
 import { useLang } from "@/i18n/LanguageContext";
@@ -13,7 +14,8 @@ const achievementIcons = [
 ];
 
 const About = () => {
-  const { t } = useLang();
+  const { lang, t } = useLang();
+  const cvPdf = lang === "en" ? cvPdfEn : cvPdfPt;
 
   return (
     <div className="min-h-screen pt-20 px-4 max-w-4xl mx-auto pb-20">
